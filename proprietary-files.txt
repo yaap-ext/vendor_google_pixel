@@ -1,4 +1,4 @@
--product/app/MarkupGoogle/MarkupGoogle.apk;PRESIGNED
+-product/app/MarkupGoogle_v2/MarkupGoogle_v2.apk:product/app/MarkupGoogle/MarkupGoogle.apk;PRESIGNED
 -product/app/SoundPickerPrebuilt/SoundPickerPrebuilt.apk;PRESIGNED;OLIBS=android.ext.adservices,androidx.window.extensions,androidx.window.sidecar;OVERRIDES=SoundPicker
 product/etc/permissions/privapp-permissions-google-p.xml
 product/etc/sysconfig/google.xml
@@ -80,7 +80,7 @@ product/media/audio/ui/VideoRecord.ogg
 product/media/audio/ui/VideoStop.ogg
 product/media/audio/ui/WirelessChargingStarted.ogg
 -product/priv-app/AndroidAutoStubPrebuilt/AndroidAutoStubPrebuilt.apk;PRESIGNED;OLIBS=androidx.window.extensions,androidx.window.sidecar
--product/priv-app/DeviceIntelligenceNetworkPrebuilt/DeviceIntelligenceNetworkPrebuilt.apk;PRESIGNED
+-product/priv-app/DeviceIntelligenceNetworkPrebuilt-astrea_20240329.00_RC02/DeviceIntelligenceNetworkPrebuilt-astrea_20240329.00_RC02.apk:product/priv-app/DeviceIntelligenceNetworkPrebuilt/DeviceIntelligenceNetworkPrebuilt.apk;PRESIGNED;OLIBS=androidx.window.extensions,androidx.window.sidecar
 -product/priv-app/DevicePersonalizationPrebuiltPixel2020/DevicePersonalizationPrebuiltPixel2020.apk;OLIBS=androidx.window.extensions,androidx.window.sidecar;PRESIGNED|1e12b727cb9d2886ff533ba980d17808609faab8
 product/priv-app/TurboPrebuilt/TurboPrebuilt.apk;PRESIGNED;OLIBS=org.apache.http.legacy,androidx.window.extensions,androidx.window.sidecar
 system_ext/etc/permissions/privapp-permissions-google-se.xml
