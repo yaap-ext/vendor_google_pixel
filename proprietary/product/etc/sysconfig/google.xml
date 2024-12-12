@@ -149,4 +149,10 @@
          in background; otherwise, it may not be able to enforce provision for managed devices. -->
     <allow-in-power-save package="com.google.android.devicelockcontroller" />
     <allow-in-data-usage-save package="com.google.android.devicelockcontroller" />
+
+
+    <!-- These packages are part of Remote Key Provisioning and are allowed to always have
+         internet access while in power save mode, or in data saver mode. -->
+    <allow-in-power-save package="com.google.android.rkpdapp" />
+    <allow-in-data-usage-save package="com.google.android.rkpdapp" />
 </config>
