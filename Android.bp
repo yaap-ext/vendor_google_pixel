@@ -75,7 +75,7 @@ android_app_import {
 	name: "Flipendo",
 	owner: "google",
 	apk: "proprietary/system_ext/app/Flipendo/Flipendo.apk",
-	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+	optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar", "org.apache.http.legacy"],
 	certificate: "platform",
 	system_ext_specific: true,
 }
