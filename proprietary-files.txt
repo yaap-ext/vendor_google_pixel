@@ -97,10 +97,10 @@ product/media/audio/ui/Unlock.ogg|942f421c14f2b024fa648ef85cd5dbf4d53550f7
 product/etc/permissions/com.google.android.apps.dialer.call_recording_audio.features.xml|42358ffb4f5a3bbdb7175fa9a0b37d3a350f1468
 
 # Clock plugins
-system_ext/priv-app/SystemUIClocks-BigNum/SystemUIClocks-BigNum.apk;NODEXPO|87b8ba88252fc5534c2eae103068ade1b28ea07a
-system_ext/priv-app/SystemUIClocks-Calligraphy/SystemUIClocks-Calligraphy.apk;NODEXPO|ba45ee0cd6fb37919b30211c81157a9aac9ee056
-system_ext/priv-app/SystemUIClocks-Flex/SystemUIClocks-Flex.apk;NODEXPO|6cd1751edcd3e53fd1f7cb3fcd66022a50b38814
-system_ext/priv-app/SystemUIClocks-Growth/SystemUIClocks-Growth.apk;NODEXPO|e5357f47322c0075eb9d2aa9d6413ea9a89314f4
-system_ext/priv-app/SystemUIClocks-Inflate/SystemUIClocks-Inflate.apk;NODEXPO|9eb2abb81e1a7468352b08a0b8051bf3931b8c9b
-system_ext/priv-app/SystemUIClocks-NumOverlap/SystemUIClocks-NumOverlap.apk;NODEXPO|5659cfc04f4c2f670861261cb66a5abca7e9203e
-system_ext/priv-app/SystemUIClocks-Metro/SystemUIClocks-Metro.apk;NODEXPO|a105aab144114105e14dd5823eb50e4800e30746
+system_ext/priv-app/SystemUIClocks-BigNum/SystemUIClocks-BigNum.apk;NODEXPO
+system_ext/priv-app/SystemUIClocks-Calligraphy/SystemUIClocks-Calligraphy.apk;NODEXPO
+system_ext/priv-app/SystemUIClocks-Flex/SystemUIClocks-Flex.apk;NODEXPO
+system_ext/priv-app/SystemUIClocks-Growth/SystemUIClocks-Growth.apk;NODEXPO
+system_ext/priv-app/SystemUIClocks-Inflate/SystemUIClocks-Inflate.apk;NODEXPO
+system_ext/priv-app/SystemUIClocks-NumOverlap/SystemUIClocks-NumOverlap.apk;NODEXPO
+system_ext/priv-app/SystemUIClocks-Metro/SystemUIClocks-Metro.apk;NODEXPO
