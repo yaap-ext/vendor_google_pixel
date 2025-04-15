@@ -1,6 +1,7 @@
 -product/app/MarkupGoogle_v2/MarkupGoogle_v2.apk:product/app/MarkupGoogle/MarkupGoogle.apk;PRESIGNED
 -product/app/SoundPickerPrebuilt_*/SoundPickerPrebuilt_*.apk:product/app/SoundPickerPrebuilt/SoundPickerPrebuilt.apk;PRESIGNED;OLIBS=android.ext.adservices,androidx.window.extensions,androidx.window.sidecar;OVERRIDES=SoundPicker
 product/etc/permissions/privapp-permissions-google-p.xml
+product/etc/sysconfig/contextual_search.xml
 product/etc/sysconfig/google.xml
 product/etc/sysconfig/google_build.xml
 product/etc/sysconfig/nexus.xml
